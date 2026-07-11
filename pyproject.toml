@@ -1,0 +1,23 @@
+[project]
+name = "agent-loop"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "openai>=2.45.0",
+    "pydantic>=2.13.4",
+]
+
+[tool.pyright]
+
+pythonVersion = "3.14"
+venvPath = "./"
+venv = ".venv"
+typeCheckingMode = "strict"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.15.21",
+]
+
